@@ -1,0 +1,22 @@
+{
+  "name": "chaleescss",
+  "version": "0.1.0",
+  "description": "Modern utility-first CSS framework built with JavaScript",
+  "keywords": [
+    "Framework",
+    "Utility-firstCSS",
+    "Modern Website",
+    "Chaleescss"
+  ],
+  "homepage": "https://github.com/chaleescss/chaleescss#readme",
+  "bugs": {
+    "url": "https://github.com/chaleescss/chaleescss/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chaleescss/chaleescss.git"
+  },
+  "license": "MIT",
+  "author": "Chaleescss Team",
+  "main": "index.js"
+}
